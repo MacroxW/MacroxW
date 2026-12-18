@@ -33,6 +33,21 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Keep all contribution cells visible
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from xml.etree import ElementTree
+
+          for path in Path("assets").glob("contribution-snake*.svg"):
+              svg = path.read_text(encoding="utf-8")
+              if '.c.c' not in svg or "</style>" not in svg:
+                  raise RuntimeError(f"Unexpected contribution grid format: {path}")
+              svg = svg.replace("</style>", ".c{animation:none!important}</style>", 1)
+              ElementTree.fromstring(svg)
+              path.write_text(svg, encoding="utf-8")
+          PY
+
       - name: Publish generated SVGs
         run: |
           test -s assets/contribution-snake.svg
