@@ -1,0 +1,49 @@
+name: Profile animations
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 9 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-animations.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-animations
+  cancel-in-progress: false
+
+jobs:
+  contribution-snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate light and dark contribution animations
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/contribution-snake.svg?palette=github-light&color_snake=#7c3aed
+            assets/contribution-snake-dark.svg?palette=github-dark&color_snake=#a78bfa
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish generated SVGs
+        run: |
+          test -s assets/contribution-snake.svg
+          test -s assets/contribution-snake-dark.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-snake.svg assets/contribution-snake-dark.svg
+          if git diff --cached --quiet; then
+            echo "Contribution graphics are already up to date."
+            exit 0
+          fi
+          git commit -m "chore: refresh contribution animations"
+          git pull --rebase origin main
+          git push origin HEAD:main
