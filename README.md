@@ -1,107 +1,58 @@
-<h1 align="center">Hi , I'm Marcos Wendy <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<div align="center">
 
-<p align="center">
-  <a href="#">
-	    <img align="right" src="https://avatars.githubusercontent.com/u/65146550?s=400&u=d2b7fd0dca2ad5e3a45542170ed3154ad49627e3&v=4" width="250px" style="border-radius: 4rem">
-  </a>
-</p>
+<img src="./assets/profile-banner.svg" width="100%" alt="Marcos Wendy — Software Engineer. Building intelligent systems and digital products." />
 
-<br>
+<br/>
 
-<p align="center"> 
-	<img src="https://komarev.com/ghpvc/?username=MacroxW&label=Profile%20views&color=0047AB&style=plastic" alt="Profile views" height="25px"/> 
-</p>
+<a href="https://www.linkedin.com/in/marcoswendy/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:wendymarcos2@gmail.com"><img src="https://img.shields.io/badge/Email-242938?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+<a href="https://github.com/MacroxW/portfolio"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Portfolio" /></a>
 
-	
-## 🧑‍💻 About me
+</div>
 
-<picture> 
-  <img align="right" src="https://i.imgur.com/hp3Z8RJ.gif" width="250px">
+## About me
+
+I'm a software developer based in Buenos Aires, Argentina. I build end-to-end products, from application architecture and cloud infrastructure to AI-powered experiences.
+
+- **Currently building:** Wubboo, a professional services platform connecting people with independent professionals.
+- **AI engineering:** Multi-agent systems, MCP integrations, conversational agents and automation.
+- **Cloud & infrastructure:** Docker, Terraform, Google Cloud, PostgreSQL and scalable backend services.
+- **Additional interests:** Smart contracts, real estate tokenization, IoT and developer tooling.
+
+## Selected projects
+
+| Project | Focus |
+| :--- | :--- |
+| **Wubboo** | Professional services marketplace with web and mobile experiences, bookings, payments, real-time communication and AI-assisted workflows. |
+| [**AI Agents Playground**](https://github.com/MacroxW/softtek-agents-playground) | Exploration of intelligent agents and multi-agent systems. |
+| [**Promptia**](https://github.com/MacroxW/promptia) | AI-focused development project. |
+| [**Jitsi Admin**](https://github.com/MacroxW/jitsi-admin) | Video conferencing administration. |
+| **Cloud Infrastructure** | Automated GCP infrastructure using Terraform, Cloud SQL, Compute Engine and containerized services. |
+| **Real Estate Tokenization** | Node.js microservices and smart contracts for property-backed tokens. |
+
+## Engineering stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **AI & automation** | Python · FastAPI · Azure OpenAI · MCP |
+| **Frontend & mobile** | TypeScript · React · Astro · React Native · Expo · HTML · CSS |
+| **Backend** | Node.js · Python · .NET · C# |
+| **Data** | PostgreSQL · MongoDB · MySQL · SQL Server |
+| **Cloud & DevOps** | Google Cloud · Docker · Terraform · Git · GitHub Actions |
+| **Other languages** | JavaScript · Java · C++ · Solidity |
+
+## Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contribution-snake.svg" />
+  <img alt="Animated snake traversing my GitHub contribution calendar" src="./assets/contribution-snake.svg" width="100%" />
 </picture>
 
-- 🏆 Experience in `Real Estate Tokenization` and secure `Smart Contracts`.
-- 👨‍💻 Passion for designing and building innovative software solutions.
-- 💻 Skilled with `React`, `Node.js`, `Python`, `Solidity`, `SQL`, `.NET`.
-- 📚 Currently focusing on `Advanced Frontend Development` & `Smart Contracts`.
-- ☁️ Hands-on with **Google Cloud** (Terraform, Docker, Cloud SQL, Compute Engine).
-- ⚡ Exploring **Multi-Agent Systems** with Azure OpenAI + FastAPI + MongoDB.
-- 🌱 Side-projects on automation, IoT devices, and smart monitoring.
+<sub>Generated from my GitHub contribution calendar by <a href="https://github.com/MacroxW/MacroxW/actions/workflows/profile-animations.yml">GitHub Actions</a> and refreshed daily.</sub>
 
 ---
 
-## 🚀 Latest Projects
-
-- 🌐 **Personal Project** → A visionary, long-term (2-year) initiative blending intelligent meetings, collaborative AI agents, a private social ecosystem, and a powerful management platform.
-- ☁️ **Cloud Infrastructure (GCP)** → Automated setup of PostgreSQL (Cloud SQL), VM in Compute Engine, and Dockerized microservices via Terraform.  
-- 🤖 **Multi-Agent MCP System** → ChatGPT-like architecture with multiple specialized agents collaborating in real-time using **Azure OpenAI**, orchestrated with **FastAPI** and **MongoDB**.  
-- 🔗 **Real Estate Tokenization** → Microservice in Node.js for property-backed tokens, enabling fluid commercialization and secure smart contracts.  
-
----
-
-## 🌐 Connect with me
-<p align="center">
-	<a href="mailto:wendymarcos2@gmail.com"><img src="https://img.shields.io/badge/gmail-%23EA4335.svg?style=plastic&logo=gmail&logoColor=white" alt="Gmail"/></a>
-	<a href="https://github.com/MacroxW"><img src="https://img.shields.io/badge/github-%23181717.svg?style=plastic&logo=github&logoColor=white" alt="GitHub"/></a>
-	<a href="https://www.linkedin.com/in/marcoswendy/"><img src="https://img.shields.io/badge/linkedin-%230A66C2.svg?style=plastic&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-</p>
-
----
-
-## 🛠️ My Skills
-
-### Programming Languages
-<p align="center">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=plastic&logo=javascript&logoColor=black">
-  <img alt="Python" src="https://img.shields.io/badge/Python-%2314354C.svg?style=plastic&logo=python&logoColor=white">
-  <img alt="Java" src="https://img.shields.io/badge/Java-%23007396.svg?style=plastic&logo=java&logoColor=white">
-  <img alt="C#" src="https://img.shields.io/badge/C%23-%23239120.svg?style=plastic&logo=csharp&logoColor=white">
-  <img alt="C++" src="https://img.shields.io/badge/C++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white">
-</p>
-
-### Frontend Development
-<p align="center">
-  <img alt="React" src="https://img.shields.io/badge/React-%2361DAFB.svg?style=plastic&logo=react&logoColor=black">
-  <img alt="Astro" src="https://img.shields.io/badge/Astro-%23FF5D01.svg?style=plastic&logo=astro&logoColor=white">
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white">
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=plastic&logo=css3&logoColor=white">
-  <img alt="SASS" src="https://img.shields.io/badge/SASS-%23CC6699.svg?style=plastic&logo=sass&logoColor=white">
-</p>
-
-### Backend Development
-<p align="center">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-%23339933.svg?style=plastic&logo=node.js&logoColor=white">
-  <img alt=".NET" src="https://img.shields.io/badge/.NET-%23512BD4.svg?style=plastic&logo=dotnet&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-%2314354C.svg?style=plastic&logo=python&logoColor=white">
-</p>
-
-### Database Management
-<p align="center">
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-%234479A1.svg?style=plastic&logo=mysql&logoColor=white">
-  <img alt="MS SQL" src="https://img.shields.io/badge/MS%20SQL-%23CC2927.svg?style=plastic&logo=microsoft%20sql%20server&logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-%23336791.svg?style=plastic&logo=postgresql&logoColor=white">
-  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-%2347A248.svg?style=plastic&logo=mongodb&logoColor=white">
-</p>
-
-### Tools & Cloud
-<p align="center">
-  <img alt="Git" src="https://img.shields.io/badge/Git-%23F05033.svg?style=plastic&logo=git&logoColor=white">
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-%23181717.svg?style=plastic&logo=github&logoColor=white">
-  <img alt="Terraform" src="https://img.shields.io/badge/Terraform-%23623CE4.svg?style=plastic&logo=terraform&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-%232496ED.svg?style=plastic&logo=docker&logoColor=white">
-  <img alt="Google Cloud" src="https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white">
-  <img alt="Postman" src="https://img.shields.io/badge/Postman-%23FF6C37.svg?style=plastic&logo=postman&logoColor=white">
-</p>
-
----
-
-## 📊 Github Stats
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MacroxW&theme=tokyonight_duo" alt="streak stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MacroxW&layout=compact&theme=tokyonight&column=4&margin-w=15&margin-h=15" alt="trophies"/>
-</p>
-
----
+<div align="center">
+  <sub>Always building, learning and exploring new ways to create useful software.</sub>
+</div>
