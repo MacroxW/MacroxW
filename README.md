@@ -26,7 +26,7 @@ I'm a software developer based in Buenos Aires, Argentina. I build end-to-end pr
 | **Wubboo** | Professional services marketplace with web and mobile experiences, bookings, payments, real-time communication and AI-assisted workflows. |
 | [**AI Agents Playground**](https://github.com/MacroxW/softtek-agents-playground) | Exploration of intelligent agents and multi-agent systems. |
 | [**Promptia**](https://github.com/MacroxW/promptia) | AI-focused development project. |
-| [**Jitsi Admin**](https://github.com/MacroxW/jitsi-admin) | Video conferencing administration. |
+| **Wubboo Developer** | Autonomous AI software engineer that understands business logic, implements changes, validates code and prepares pull requests for review. |
 | **Cloud Infrastructure** | Automated GCP infrastructure using Terraform, Cloud SQL, Compute Engine and containerized services. |
 | **Real Estate Tokenization** | Node.js microservices and smart contracts for property-backed tokens. |
 
